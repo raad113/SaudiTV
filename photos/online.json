@@ -157,6 +157,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
+"a": "Matt Anderson Photography/Getty Images",
+"l": "Bing",
+"p": "The Quiraing, Trotternish, Isle of Skye, Scotland",
+"b": 0.33
+},
+{
 "u": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
 "a": "Roberto Moiola/Sysaworld/Getty Images",
@@ -211,14 +219,6 @@
 "l": "Bing",
 "p": "Fiddlehead fern",
 "b": 0.2
-},
-{
-"u": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Ermita+Santa+Justa+chapel&form=hpcapt&filters=HpDate%3a%2220261122_0800%22",
-"a": "Tramont_ana/Getty Images",
-"l": "Bing",
-"p": "The chapel and hermitage of Santa Justa in Cantabria, Spain",
-"b": 0.43
 }
 ],
 "art": [
