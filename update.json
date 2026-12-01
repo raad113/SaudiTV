@@ -1,24 +1,24 @@
 {
-  "versionCode": 9254,
-  "versionName": "9.254",
-  "tag": "v9254",
-  "notes": "يثبت التطبيق دون أن يمنعه Google Play Protect، و«الإعداد الكامل» يعمل على أجهزة Google TV الحديثة بإقران من الهاتف.",
+  "versionCode": 9255,
+  "versionName": "9.255",
+  "tag": "v9255",
+  "notes": "شاشة التوقف تتحرك بهدوء عنصرًا بعد عنصر بدل الاهتزاز، وتوضيح خطوة الإقران من الهاتف.",
   "apks": [
     {
       "package": "com.raad.sauditv.screensaver",
       "file": "saudi-tv-installer.apk",
-      "versionCode": 9254,
-      "url": "https://github.com/raad113/SaudiTV/releases/download/v9254/saudi-tv-installer.apk",
-      "sha256": "2783267bdee909ed1d3e83d4c9e2f3b4484315801db5d0e11e4adf3eeed633fc",
-      "size": 20053390
+      "versionCode": 9255,
+      "url": "https://github.com/raad113/SaudiTV/releases/download/v9255/saudi-tv-installer.apk",
+      "sha256": "4deceb43d6f4a602e19e9267e18bdbe441bd3cb169aca1809696cdb27c9aa65a",
+      "size": 20052829
     },
     {
       "package": "com.raad.sauditv.home",
       "file": "saudi-tv-home.apk",
-      "versionCode": 9254,
-      "url": "https://github.com/raad113/SaudiTV/releases/download/v9254/saudi-tv-home.apk",
-      "sha256": "c0e274531a06cc045f4a25e6bc090384408419a6dafd59327dbf13c029ccbfee",
-      "size": 2778885
+      "versionCode": 9255,
+      "url": "https://github.com/raad113/SaudiTV/releases/download/v9255/saudi-tv-home.apk",
+      "sha256": "048072c6b6b3051beda5b62ff1456738cbf276d063e649270493e41254895873",
+      "size": 2778593
     }
   ]
 }
