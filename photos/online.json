@@ -157,6 +157,22 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
+"a": "Diana Robinson Photography/Getty Images",
+"l": "Bing",
+"p": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida",
+"b": 0.4
+},
+{
+"u": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0800%22",
+"a": "Andy Rouse/Nature Picture Library",
+"l": "Bing",
+"p": "Cheetah female and cub, Samburu, Kenya",
+"b": 0.42
+},
+{
 "u": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
 "a": "Vincent Grafhorst/Minden Pictures",
@@ -203,22 +219,6 @@
 "l": "Bing",
 "p": "Old town and Vltava River, Prague, Czechia",
 "b": 0.51
-},
-{
-"u": "https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Lake+Powell&form=hpcapt&filters=HpDate%3a%2220261127_0800%22",
-"a": "Jeff Foott/Minden",
-"l": "Bing",
-"p": "Butte at sunset, Face Canyon, Lake Powell, Utah",
-"b": 0.48
-},
-{
-"u": "https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Thanksgiving&form=hpcapt&filters=HpDate%3a%2220261126_0800%22",
-"a": "davidsdodd/Getty Images",
-"l": "Bing",
-"p": "Two wild tom turkeys",
-"b": 0.39
 }
 ],
 "art": [
