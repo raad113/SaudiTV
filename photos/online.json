@@ -3,6 +3,14 @@
 "saudi": [],
 "world": [
 {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/1920px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg",
+"a": "Tisha Mukherjee",
+"l": "CC BY-SA 4.0",
+"p": "",
+"b": 0.52
+},
+{
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/1920px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
 "a": "This Photo was taken by Timothy A. Gonsalves . Feel free to…",
@@ -145,17 +153,17 @@
 "l": "CC BY-SA 4.0",
 "p": "",
 "b": 0.47
-},
-{
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rain_Quail_in_Bhigwan_August_2025_by_Tisha_Mukherjee_13.jpg/1920px-Rain_Quail_in_Bhigwan_August_2025_by_Tisha_Mukherjee_13.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Rain_Quail_in_Bhigwan_August_2025_by_Tisha_Mukherjee_13.jpg",
-"a": "Tisha Mukherjee",
-"l": "CC BY-SA 4.0",
-"p": "",
-"b": 0.6
 }
 ],
 "bing": [
+{
+"u": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
+"a": "ZoltanGabor/Getty Images",
+"l": "Bing",
+"p": "Fisherman's Bastion overlooking the Danube, Budapest, Hungar",
+"b": 0.45
+},
 {
 "u": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Bowmans+Beach+Mangrove+Canal+Sanibel+Island+Florida&form=hpcapt&filters=HpDate%3a%2220261205_0800%22",
@@ -211,14 +219,6 @@
 "l": "Bing",
 "p": "Sommarøy Bridge from above, Tromso, Norway",
 "b": 0.17
-},
-{
-"u": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Prague+bridges&form=hpcapt&filters=HpDate%3a%2220261128_0800%22",
-"a": "Lara_Uhryn/Getty Images",
-"l": "Bing",
-"p": "Old town and Vltava River, Prague, Czechia",
-"b": 0.51
 }
 ],
 "art": [
