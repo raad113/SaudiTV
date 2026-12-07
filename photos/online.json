@@ -3,6 +3,14 @@
 "saudi": [],
 "world": [
 {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/1920px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg",
+"a": "Dominicus Johannes Bergsma.",
+"l": "CC BY-SA 4.0",
+"p": "",
+"b": 0.54
+},
+{
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/1920px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg",
 "a": "Tisha Mukherjee",
@@ -157,6 +165,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
+"a": "Michael Warwick/Shutterstock",
+"l": "Bing",
+"p": "American flag flying over the USS Arizona memorial, Pearl Ha",
+"b": 0.48
+},
+{
 "u": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
 "a": "ZoltanGabor/Getty Images",
@@ -211,14 +227,6 @@
 "l": "Bing",
 "p": "The Quiraing, Trotternish, Isle of Skye, Scotland",
 "b": 0.33
-},
-{
-"u": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0800%22",
-"a": "Roberto Moiola/Sysaworld/Getty Images",
-"l": "Bing",
-"p": "Sommarøy Bridge from above, Tromso, Norway",
-"b": 0.17
 }
 ],
 "art": [
