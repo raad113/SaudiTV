@@ -165,6 +165,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
+"a": "Roberto Moiola/Getty Images",
+"l": "Bing",
+"p": "Snow-covered forest under the Northern Lights, Levi, Lapland",
+"b": 0.54
+},
+{
 "u": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate%3a%2220261207_0800%22",
 "a": "Michael Warwick/Shutterstock",
@@ -219,14 +227,6 @@
 "l": "Bing",
 "p": "Emperor penguins, Queen Maud Land, Antarctica",
 "b": 0.79
-},
-{
-"u": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
-"a": "Matt Anderson Photography/Getty Images",
-"l": "Bing",
-"p": "The Quiraing, Trotternish, Isle of Skye, Scotland",
-"b": 0.33
 }
 ],
 "art": [
