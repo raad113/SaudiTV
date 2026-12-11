@@ -1,24 +1,24 @@
 {
-  "versionCode": 9255,
-  "versionName": "9.255",
-  "tag": "v9255",
-  "notes": "شاشة التوقف تتحرك بهدوء عنصرًا بعد عنصر بدل الاهتزاز، وتوضيح خطوة الإقران من الهاتف.",
+  "versionCode": 9256,
+  "versionName": "9.256",
+  "tag": "v9256",
+  "notes": "عودة ترتيب الدوري والمباريات بعد أن صار مصدرها يرفض بعض الشبكات.",
   "apks": [
     {
       "package": "com.raad.sauditv.screensaver",
       "file": "saudi-tv-installer.apk",
-      "versionCode": 9255,
-      "url": "https://github.com/raad113/SaudiTV/releases/download/v9255/saudi-tv-installer.apk",
-      "sha256": "4deceb43d6f4a602e19e9267e18bdbe441bd3cb169aca1809696cdb27c9aa65a",
-      "size": 20052829
+      "versionCode": 9256,
+      "url": "https://github.com/raad113/SaudiTV/releases/download/v9256/saudi-tv-installer.apk",
+      "sha256": "ab46b84c1791deab43859a0e82c23520f6ae33f3c96903101ce1526078429b9d",
+      "size": 20053476
     },
     {
       "package": "com.raad.sauditv.home",
       "file": "saudi-tv-home.apk",
-      "versionCode": 9255,
-      "url": "https://github.com/raad113/SaudiTV/releases/download/v9255/saudi-tv-home.apk",
-      "sha256": "048072c6b6b3051beda5b62ff1456738cbf276d063e649270493e41254895873",
-      "size": 2778593
+      "versionCode": 9256,
+      "url": "https://github.com/raad113/SaudiTV/releases/download/v9256/saudi-tv-home.apk",
+      "sha256": "8cf18158f40a9f92d9ea9a2fa49da41d595dd42e8228e2e6c850a7b7a705b14b",
+      "size": 2778773
     }
   ]
 }
