@@ -83,6 +83,9 @@ uninstalls both apps.
   Tanzil's [translations](https://tanzil.net/trans/), for non-commercial use. The Madani mushaf's page table: Tanzil's
   [Quran metadata](https://tanzil.net/docs/quran_metadata) (CC BY 3.0). Made by `.github/tools/fetch_quran.py`.
 - Recitations and verse timings: [mp3quran.net](https://mp3quran.net), streamed, nothing bundled.
+- Adhkar recordings «أذكار الصباح والمساء» (the screensaver's «قراءة الأذكار صوتيًا»): Makkah Live
+  ([makkahlive.net](https://makkahlive.net)) via the [Internet Archive](https://archive.org/details/makkah-live.-net-athkar-01),
+  streamed, nothing bundled.
 - أذكار الصباح والمساء: [Seen-Arabic/Morning-And-Evening-Adhkar-DB](https://github.com/Seen-Arabic/Morning-And-Evening-Adhkar-DB)
   (MIT, [assets/adhkar/LICENSE.txt](assets/adhkar/LICENSE.txt)), in `assets/adhkar/adhkar.txt` with one fatha added.
 - Fonts: Amiri Quran for the Quran's text (SIL Open Font License, [assets/fonts/AmiriQuran-OFL.txt](assets/fonts/AmiriQuran-OFL.txt)),
