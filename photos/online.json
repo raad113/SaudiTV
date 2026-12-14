@@ -181,6 +181,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
+"a": "Marie Read/Minden Pictures",
+"l": "Bing",
+"p": "Common redpoll perched in alder during a snowstorm in New Yo",
+"b": 0.66
+},
+{
 "u": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate%3a%2220261213_0800%22",
 "a": "Jude Limage/Getty Images",
@@ -235,14 +243,6 @@
 "l": "Bing",
 "p": "American flag flying over the USS Arizona memorial, Pearl Ha",
 "b": 0.48
-},
-{
-"u": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
-"a": "ZoltanGabor/Getty Images",
-"l": "Bing",
-"p": "Fisherman's Bastion overlooking the Danube, Budapest, Hungar",
-"b": 0.45
 }
 ],
 "art": [
