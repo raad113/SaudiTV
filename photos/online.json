@@ -189,6 +189,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
+"a": "24K-Production/Alamy",
+"l": "Bing",
+"p": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+"b": 0.48
+},
+{
 "u": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
 "a": "Arnulf Hettrich/Getty Images",
@@ -243,14 +251,6 @@
 "l": "Bing",
 "p": "Temple of Apollo in Side, Antalya, Türkiye",
 "b": 0.4
-},
-{
-"u": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate%3a%2220261208_0800%22",
-"a": "Roberto Moiola/Getty Images",
-"l": "Bing",
-"p": "Snow-covered forest under the Northern Lights, Levi, Lapland",
-"b": 0.54
 }
 ],
 "art": [
