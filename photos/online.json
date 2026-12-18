@@ -185,17 +185,17 @@
 "l": "CC BY-SA 4.0",
 "p": "",
 "b": 0.64
-},
-{
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/1920px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
-"a": "Tisha Mukherjee",
-"l": "CC BY-SA 4.0",
-"p": "",
-"b": 0.42
 }
 ],
 "bing": [
+{
+"u": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
+"a": "Sean Pavone/Getty Images",
+"l": "Bing",
+"p": "Porto Venere, La Spezia, Italy",
+"b": 0.47
+},
 {
 "u": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
@@ -251,14 +251,6 @@
 "l": "Bing",
 "p": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, ",
 "b": 0.3
-},
-{
-"u": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
-"a": "Ben Hall/Nature Picture Library",
-"l": "Bing",
-"p": "Fallow deer at dawn, Cheshire, England",
-"b": 0.39
 }
 ],
 "art": [
