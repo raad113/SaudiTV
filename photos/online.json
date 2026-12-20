@@ -3,6 +3,14 @@
 "saudi": [],
 "world": [
 {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/1920px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
+"a": "Dietmar Rabich",
+"l": "CC BY-SA 4.0",
+"p": "",
+"b": 0.66
+},
+{
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/1920px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
 "a": "Tisha Mukherjee",
@@ -197,6 +205,22 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
+"a": "Piotr Krzeslak/Shutterstock",
+"l": "Bing",
+"p": "Aurora borealis over Hamnøy in Norway",
+"b": 0.29
+},
+{
+"u": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
+"a": "Juan Carlos Munoz/Minden",
+"l": "Bing",
+"p": "Two giant pandas climbing a tree, Sichuan, China",
+"b": 0.58
+},
+{
 "u": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
 "a": "Sean Pavone/Getty Images",
@@ -243,22 +267,6 @@
 "l": "Bing",
 "p": "Icelandic horses at sunset",
 "b": 0.56
-},
-{
-"u": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=National+Poinsettia+Day&form=hpcapt&filters=HpDate%3a%2220261212_0800%22",
-"a": "egiadone/Getty Images",
-"l": "Bing",
-"p": "Poinsettia plant",
-"b": 0.32
-},
-{
-"u": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
-"a": "anand purohit/Getty Images",
-"l": "Bing",
-"p": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, ",
-"b": 0.3
 }
 ],
 "art": [
