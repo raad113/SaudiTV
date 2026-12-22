@@ -205,6 +205,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
+"a": "DenisTangneyJr/Getty Images",
+"l": "Bing",
+"p": "Holiday lights on Cape Neddick Light in York, Maine",
+"b": 0.25
+},
+{
 "u": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
 "a": "bingdian/Getty Images",
@@ -259,14 +267,6 @@
 "l": "Bing",
 "p": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
 "b": 0.33
-},
-{
-"u": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
-"a": "Marie Read/Minden Pictures",
-"l": "Bing",
-"p": "Common redpoll perched in alder during a snowstorm in New Yo",
-"b": 0.66
 }
 ],
 "art": [
