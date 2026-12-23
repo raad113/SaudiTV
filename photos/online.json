@@ -205,6 +205,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
+"a": "Chris Mitchell Photography/Getty Images",
+"l": "Bing",
+"p": "The Dome restaurant in Edinburgh, Scotland",
+"b": 0.26
+},
+{
 "u": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0800%22",
 "a": "DenisTangneyJr/Getty Images",
@@ -259,14 +267,6 @@
 "l": "Bing",
 "p": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
 "b": 0.48
-},
-{
-"u": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
-"a": "Arnulf Hettrich/Getty Images",
-"l": "Bing",
-"p": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
-"b": 0.33
 }
 ],
 "art": [
