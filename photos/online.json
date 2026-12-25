@@ -193,17 +193,17 @@
 "l": "CC BY 4.0",
 "p": "",
 "b": 0.5
-},
-{
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Horses_grazing_at_Trunkol_meadow%2C_Jammu_and_Kashmir%2C_India_%28crop%29.jpg/1920px-Horses_grazing_at_Trunkol_meadow%2C_Jammu_and_Kashmir%2C_India_%28crop%29.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Horses_grazing_at_Trunkol_meadow,_Jammu_and_Kashmir,_India_(crop).jpg",
-"a": "UnpetitproleX",
-"l": "CC BY 4.0",
-"p": "",
-"b": 0.49
 }
 ],
 "bing": [
+{
+"u": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0800%22",
+"a": "Oliver Borchert/Shutterstock",
+"l": "Bing",
+"p": "Reindeer in winter, Lapland, Finland",
+"b": 0.61
+},
 {
 "u": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate%3a%2220261224_0800%22",
@@ -259,14 +259,6 @@
 "l": "Bing",
 "p": "Porto Venere, La Spezia, Italy",
 "b": 0.47
-},
-{
-"u": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261217_0800%22",
-"a": "iStock/Getty Images Plus",
-"l": "Bing",
-"p": "First Tadami River Bridge, Fukushima Prefecture, Japan",
-"b": 0.68
 }
 ],
 "art": [
