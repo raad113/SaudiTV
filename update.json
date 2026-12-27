@@ -1,24 +1,24 @@
 {
-  "versionCode": 9257,
-  "versionName": "9.257",
-  "tag": "v9257",
-  "notes": "زر «سورة الكهف» يوم الجمعة، وأذكار الصباح والمساء بالصوت في شاشة التوقف.",
+  "versionCode": 9259,
+  "versionName": "9.259",
+  "tag": "v9259",
+  "notes": "شريط الأسواق يهدأ بعد ٥ دقائق بدون ريموت وفي شاشة التوقف، والتطبيق أخف على التلفزيون.",
   "apks": [
     {
       "package": "com.raad.sauditv.screensaver",
       "file": "saudi-tv-installer.apk",
-      "versionCode": 9257,
-      "url": "https://github.com/raad113/SaudiTV/releases/download/v9257/saudi-tv-installer.apk",
-      "sha256": "37a59383e2a51a778380924abd0f41032ca13b3971179302afed0c2707523c08",
-      "size": 20060459
+      "versionCode": 9259,
+      "url": "https://github.com/raad113/SaudiTV/releases/download/v9259/saudi-tv-installer.apk",
+      "sha256": "e99e4a3ba108d66a3a618d14ef08a057a6f1bc4cba359799ec8089e4d88abc1c",
+      "size": 20060002
     },
     {
       "package": "com.raad.sauditv.home",
       "file": "saudi-tv-home.apk",
-      "versionCode": 9257,
-      "url": "https://github.com/raad113/SaudiTV/releases/download/v9257/saudi-tv-home.apk",
-      "sha256": "c1859f2789d0f261a4ec03cec7f064b227ef0f5a24d5c010a0807a96d3c4548f",
-      "size": 2782097
+      "versionCode": 9259,
+      "url": "https://github.com/raad113/SaudiTV/releases/download/v9259/saudi-tv-home.apk",
+      "sha256": "49b87f2c1ccd48f7f011bdca451550a57d38a3a3f88c545d28b49822b6e0c9f6",
+      "size": 2781849
     }
   ]
 }
