@@ -205,6 +205,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0800%22",
+"a": "nevereverro/Getty Images",
+"l": "Bing",
+"p": "Aurora borealis over Ilulissat, Greenland",
+"b": 0.27
+},
+{
 "u": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0800%22",
 "a": "Pete Rowbottom/Getty Images",
@@ -259,14 +267,6 @@
 "l": "Bing",
 "p": "Aurora borealis over Hamnøy in Norway",
 "b": 0.29
-},
-{
-"u": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
-"a": "Juan Carlos Munoz/Minden",
-"l": "Bing",
-"p": "Two giant pandas climbing a tree, Sichuan, China",
-"b": 0.58
 }
 ],
 "art": [
