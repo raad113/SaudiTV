@@ -3,6 +3,14 @@
 "saudi": [],
 "world": [
 {
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/1920px-SnowyOwlAmericanBlackDuck.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg",
+"a": "Chuck Homler d/b/a Focus On Wildlife",
+"l": "CC BY-SA 3.0",
+"p": "",
+"b": 0.34
+},
+{
 "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/1920px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
 "page": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
 "a": "Giles Laurent",
@@ -193,17 +201,17 @@
 "l": "CC BY-SA 4.0",
 "p": "",
 "b": 0.67
-},
-{
-"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vignes_pr%C3%A8s_du_Pic_de_Vissou_-_October_2020.jpg/1920px-Vignes_pr%C3%A8s_du_Pic_de_Vissou_-_October_2020.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Vignes_pr%C3%A8s_du_Pic_de_Vissou_-_October_2020.jpg",
-"a": "Christian Ferrer",
-"l": "CC BY 4.0",
-"p": "",
-"b": 0.5
 }
 ],
 "bing": [
+{
+"u": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0800%22",
+"a": "ImagesofIndia/Shutterstock",
+"l": "Bing",
+"p": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India",
+"b": 0.38
+},
 {
 "u": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261227_0800%22",
@@ -259,14 +267,6 @@
 "l": "Bing",
 "p": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summe",
 "b": 0.57
-},
-{
-"u": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0800%22",
-"a": "Piotr Krzeslak/Shutterstock",
-"l": "Bing",
-"p": "Aurora borealis over Hamnøy in Norway",
-"b": 0.29
 }
 ],
 "art": [
