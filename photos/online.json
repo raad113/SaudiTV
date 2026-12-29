@@ -205,6 +205,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0800%22",
+"a": "Maciej Rutkowski/Getty Images",
+"l": "Bing",
+"p": "Chocolate Hills in Bohol, Philippines",
+"b": 0.38
+},
+{
 "u": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0800%22",
 "a": "ImagesofIndia/Shutterstock",
@@ -259,14 +267,6 @@
 "l": "Bing",
 "p": "Holiday lights on Cape Neddick Light in York, Maine",
 "b": 0.25
-},
-{
-"u": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
-"a": "bingdian/Getty Images",
-"l": "Bing",
-"p": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summe",
-"b": 0.57
 }
 ],
 "art": [
