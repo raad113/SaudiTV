@@ -205,6 +205,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0800%22",
+"a": "oversnap/Getty Images",
+"l": "Bing",
+"p": "Big Ben at midnight on New Year's Eve, London, England",
+"b": 0.37
+},
+{
 "u": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0800%22",
 "a": "Robert Harding/Adobe Stock",
@@ -259,14 +267,6 @@
 "l": "Bing",
 "p": "Snow globes at a Christmas market in Salzburg, Austria",
 "b": 0.42
-},
-{
-"u": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate%3a%2220261223_0800%22",
-"a": "Chris Mitchell Photography/Getty Images",
-"l": "Bing",
-"p": "The Dome restaurant in Edinburgh, Scotland",
-"b": 0.26
 }
 ],
 "art": [
