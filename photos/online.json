@@ -213,6 +213,14 @@
 ],
 "bing": [
 {
+"u": "https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_1920x1080.jpg",
+"page": "https://www.bing.com/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate%3a%2220270102_0800%22",
+"a": "Roberto Moiola/Getty Images",
+"l": "Bing",
+"p": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, ",
+"b": 0.38
+},
+{
 "u": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg",
 "page": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0800%22",
 "a": "Photoservice/Getty Images Plus",
@@ -267,14 +275,6 @@
 "l": "Bing",
 "p": "Peak District National Park, Derbyshire, England",
 "b": 0.53
-},
-{
-"u": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg",
-"page": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0800%22",
-"a": "Oliver Borchert/Shutterstock",
-"l": "Bing",
-"p": "Reindeer in winter, Lapland, Finland",
-"b": 0.61
 }
 ],
 "art": [
